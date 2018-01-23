@@ -63,12 +63,10 @@ Plugin is just API.
 
 ## In progress
 * Qnetd daemon
-  * Support for heuristics (small changes in API)
   * Documentation (man pages + Wiki design document and howto add new message/option/algorithm)
   * Test SSL certificate expiration/renew workflow
 * Qdevice-net
-  * Support for heuristics (qdevice creates unix socket + binary using socket)
-  * Documentation Wiki design document and howto add new message/option/algorithm)
+  * Documentation - howto add new message/option/algorithm)
   * "Unit-tests" - fake client (simulating cmap/votequorum)?
 
 ## Calculations
