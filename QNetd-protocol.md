@@ -48,7 +48,7 @@ Following message types are defined:
 
 - Set option reply, type 7
 
-  Return all connection options. List of supported options are equal to Set option(6) message.
+  Return all supported connection options requested in Set option(6) message. List of supported options are equal to Set option(6) message.
 
 - Echo request, type 8
 
