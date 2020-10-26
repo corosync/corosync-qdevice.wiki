@@ -44,7 +44,7 @@ Following message types are defined:
 
 - Set option, type 6
 
-  Set connection option(s). Currently supported is heartbeat timeout (12). Server must reply with set option reply message (7)
+  Set connection option(s). Currently supported is heartbeat timeout (12) and keep active partition tie breaker (23). Server must reply with set option reply message (7)
 
 - Set option reply, type 7
 
@@ -139,6 +139,7 @@ Following options are defined:
 - 20 - Quorate - 1 byte - 0 = Partition is not quorate, 1 = partition is quorate
 - 21 - Tie breaker - 5 bytes - Compound of 1 byte type and 4 bytes node id. Type can be 1 = lowest, 2 = highest and 3 = specific node id. 4 bytes of node id is used only for type 3.
 - 22 - Heuristics - 1 byte - 1 (pass) = heuristics passed, 2 (fail) = heuristics failed
+- 23 - Keep active partition tie breaker - 1 byte - 0 = Do not use keep active partition tie breaker (disabled), 1 = Do use keep active partition tie breaker (enabled)
 
 Reply error codes:
 - 0 - No error
