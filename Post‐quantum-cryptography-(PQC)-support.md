@@ -1,0 +1,1 @@
+For full support of Post-quantum cryptography (PQC) it's required to have corosync-qdevice version at least 3.0.5 and system/NSS which supports PQC PKI.
